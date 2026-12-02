@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-My project: https://mynav.site
+My project: https://mynav.top
 
 <!--
 **amujack/amujack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
